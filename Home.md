@@ -5,3 +5,4 @@ Welcome to the gymshark_FSP wiki!
 
 [GymShark Live](https://www.google.com/)
 * [MVP List](https://github.com/Daniellien2018/gymshark_FSP/wiki/MVP-List)
+* [Schema](https://github.com/Daniellien2018/gymshark_FSP/wiki/Shema)
