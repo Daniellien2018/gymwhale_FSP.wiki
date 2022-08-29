@@ -1,4 +1,5 @@
 This is the Sample State
+``` javascript
 {
     entities: {
         user: {
@@ -85,3 +86,4 @@ This is the Sample State
         reviewErrors: ["Missing field(s) in form"]
     }
 }
+```
