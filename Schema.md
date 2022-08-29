@@ -42,6 +42,21 @@
 * belongs_to user
 * belongs_to product
 
+## Shopping Session
+|  Column | Datatype  | details |
+|---|---|---|
+|  id | bigint  | not null, primary key  |
+|  user_id | bigint  | not null, foreign key, indexed  |
+|  total | decimal  | not null, default '0.00'  |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* unique_key session_index (id, user_id)
+* user_id references user
+* belongs_to users
+* has_many cart_items
+
+## cart_items
+
 
 
 
