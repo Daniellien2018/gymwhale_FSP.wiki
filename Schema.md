@@ -2,7 +2,7 @@
 ## Users
 | Column Name | Data Type | Details|
 |---|---|---|
-|id|integer|not null, primary key   |
+|id|bigint|not null, primary key   |
 |  username|  string | not null, indexed, unique   |
 |  email |  string | not null, indexed, unique   |
 |  password_digest| string   |not null   |
@@ -17,9 +17,9 @@
 
 
 ## Products
-|Column| Data type | details|
+| Column Name | Data Type | Details|
 |---|---|---|
-|id| bigint  | not null, primary, key  |
+|id|bigint|not null, primary key   |
 |  name |  string  |  not null  |
 | desc  |  text  |   |
 | price  | decimal  | not null   |
@@ -29,9 +29,9 @@
 * has_many shopping_sessions
 
 ## Reviews
-| Column | data type | details   |
+| Column Name | Data Type | Details|
 |---|---|---|
-|  id | bigint   | not null, primary key   |
+|id|bigint|not null, primary key   |
 |  review | text  |  not nulll,  |
 | user_id  | bigint  | not null, foreign key, indexed  |
 |  product_id | bigint   |not null, foreign key, indexed   |
@@ -43,9 +43,9 @@
 * belongs_to product
 
 ## Shopping Session
-|  Column | Datatype  | details |
+| Column Name | Data Type | Details|
 |---|---|---|
-|  id | bigint  | not null, primary key  |
+|id|bigint|not null, primary key   |
 |  user_id | bigint  | not null, foreign key, indexed  |
 |  total | decimal  | not null, default '0.00'  |
 |  created_at | timestamp   | not null  |
@@ -55,12 +55,57 @@
 * belongs_to users
 * has_many cart_items
 
-## cart_items
+## Cart Items
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+| session_id  | bigint  | not null,foreign key, indexed  |
+|  product_id | bigint  | not null, foreign key, indexed  |
+| quantity  | integer  | not null  |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* session_id references session
+* product_id references product
+* belongs_to shopping_session
+* belongs_to product
+
+## Order Items
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+|  order_id |bigint   | not null, foreign key, indexed  |
+|  product_id | bigint  | not null, foreign key, indexed   |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* order_id references order details
+* product_id references product
+
+
+## Order Details
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+|  user_id |bigint   | not null, foreign key, indexed  |
+|  payment_id | bigint   | not null, foreign key, indexed   |
+|   total| decimal  |not null, default '0.00'   |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* user_id references user
+* payment_id references payment_details
+* belongs_to user
+* belons_to payment_details
 
 
 
-
-
-
-
-## 
+## Payment Details 
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+|  order_id | bigint  |not null, foreign key, indexed   |
+|  amount | decimal   | not null, default '0.00'  |
+| status | varchar  |not null, default 'unpaid'   |
+|  payment_type | varchar  |not null, default 'unpaid'   |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* order_id references order details
+* belongs_to order_details
