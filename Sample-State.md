@@ -1,4 +1,12 @@
 This is the Sample State
 ``` js
-this is js
+{
+ entities: {}
+ ui: {}
+ errors: {
+   userErrors: ["Incorrect Username or Password"]
+   paymentErrors: ["Missing/Incorrect field(s) in form"]
+   reviewErrors: ["Missing field(s) in form"]
+ }
+}
 ```
