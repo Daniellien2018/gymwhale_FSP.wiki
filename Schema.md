@@ -28,6 +28,20 @@
 * has_many reviews
 * has_many shopping_sessions
 
+## Cart Items
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+| session_id  | bigint  | not null,foreign key, indexed  |
+|  product_id | bigint  | not null, foreign key, indexed  |
+| quantity  | integer  | not null  |
+|  created_at | timestamp   | not null  |
+|  modified_at  | timestamp  | not null   |
+* session_id references session
+* product_id references product
+* belongs_to shopping_session
+* belongs_to product
+
 ## Reviews
 | Column Name | Data Type | Details|
 |---|---|---|
@@ -42,6 +56,10 @@
 * belongs_to user
 * belongs_to product
 
+
+
+***
+
 ## Shopping Session
 | Column Name | Data Type | Details|
 |---|---|---|
@@ -54,20 +72,6 @@
 * user_id references user
 * belongs_to users
 * has_many cart_items
-
-## Cart Items
-| Column Name | Data Type | Details|
-|---|---|---|
-|id|bigint|not null, primary key   |
-| session_id  | bigint  | not null,foreign key, indexed  |
-|  product_id | bigint  | not null, foreign key, indexed  |
-| quantity  | integer  | not null  |
-|  created_at | timestamp   | not null  |
-|  modified_at  | timestamp  | not null   |
-* session_id references session
-* product_id references product
-* belongs_to shopping_session
-* belongs_to product
 
 ## Order Items
 | Column Name | Data Type | Details|
