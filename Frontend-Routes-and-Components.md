@@ -12,5 +12,5 @@
 	- Product
 - /cartItems
 	- ItemsInCart
-- /OrderItems
+- /orderItems
 	- ItemsInOrder
