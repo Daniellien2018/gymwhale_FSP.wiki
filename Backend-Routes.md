@@ -6,7 +6,7 @@
 - GET /api/users - Returns user information 
 - POST /api/users - Sign Up
 
-# Session (Signin/Signout)
+## Session (Signin/Signout)
 - POST /api/session - Sign In
 - DELETE /api/session -Sign Out
 
@@ -32,7 +32,7 @@
 - DELETE /api/paymentDetails/:id - remove a paymentDetails
 
 
-## All Routes (For reference)
+### All Routes (For reference)
 - GET, /users, index action
 - GET, /users/new, new action 
 - POST, /users,  create action
