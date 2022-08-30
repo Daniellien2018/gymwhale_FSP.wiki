@@ -1,5 +1,5 @@
-#HTMl 
-- GET/ 
+#HTML 
+- GET/ - StaticPagesController#root
 
 # API Endpoints
 ## Users (Need to be able to create a user)
