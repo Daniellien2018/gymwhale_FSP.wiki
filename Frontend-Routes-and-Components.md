@@ -1,1 +1,16 @@
-These are the Frontend Routes and Components
+# These are the Frontend Routes and Components
+- /
+	- Splash
+- /Sign In
+	- SessionForm
+- /Sign Up
+	- SessionForm
+- /users/userID
+	- UserProfile
+- /product/productID
+	- ProductList
+	- Product
+- /cartItems
+	- ItemsInCart
+- /OrderItems
+	- ItemsInOrder
