@@ -9,12 +9,13 @@
 | session_token | string    |not null, indexed, unique   |
 |  created_at | datetime  | not null  |
 |  updated_at | datetime  | not null  |
+```
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
 * has_many products
 * has_many reviews
-
+```
 
 ## Products
 | Column Name | Data Type | Details|
@@ -34,15 +35,17 @@
 | Column Name | Data Type | Details|
 |---|---|---|
 |id|bigint|not null, primary key   |
-| session_id  | bigint  | not null,foreign key, indexed  |
+| user_id| bigint  | not null,foreign key, indexed  |
 |  product_id | bigint  | not null, foreign key, indexed  |
 | quantity  | integer  | not null  |
 |  created_at | timestamp   | not null  |
 |  modified_at  | timestamp  | not null   |
-* session_id references session
+```
+* user_id references user
 * product_id references product
-* belongs_to shopping_session
+* belongs_to user
 * belongs_to product
+```
 
 ## Reviews
 | Column Name | Data Type | Details|
@@ -53,11 +56,12 @@
 |  product_id | bigint   |not null, foreign key, indexed   |
 |  created_at | timestamp   | not null  |
 |  modified_at  | timestamp  | not null   |
+```
 * user_id references user
 * product_id references product
 * belongs_to user
 * belongs_to product
-
+```
 
 
 ***
