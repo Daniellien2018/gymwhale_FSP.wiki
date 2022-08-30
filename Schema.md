@@ -25,8 +25,10 @@
 | price  | decimal  | not null   |
 |   created_at| timestamp  |  not null  |
 |  modified_at | timestamp  | not null  |
+```
 * has_many reviews
-* has_many shopping_sessions
+* has_many cartItems
+```
 
 ## Cart Items
 | Column Name | Data Type | Details|
