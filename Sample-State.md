@@ -68,14 +68,14 @@ This is the Sample State
                 paymentType: "visa"
             }
         }
-    }
         shopping_session: {
             1:{
                 id: 1,
                 user_id: 1,
                 total: '90.00'
             }
-        },
+        }
+    },
     ui: {
         loading: true/false,
         modal: true/false
