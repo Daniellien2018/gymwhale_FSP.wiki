@@ -31,13 +31,6 @@ This is the Sample State
                 product_id: 1
             }
         }
-        shopping_session: {
-            1:{
-                id: 1,
-                user_id: 1,
-                total: '90.00'
-            }
-        }
         cartItem: {
             1:{
                 id: 1,
@@ -75,7 +68,14 @@ This is the Sample State
                 paymentType: "visa"
             }
         }
-    },
+    }
+        shopping_session: {
+            1:{
+                id: 1,
+                user_id: 1,
+                total: '90.00'
+            }
+        },
     ui: {
         loading: true/false,
         modal: true/false
