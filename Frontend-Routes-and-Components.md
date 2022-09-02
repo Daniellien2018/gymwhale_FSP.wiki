@@ -5,11 +5,14 @@
 	- SessionForm
 - /Sign Up
 	- SessionForm
-- /users/userID
-	- UserProfile
+- /account
+	- user info + order history
 - /product/productID
-	- ProductList
-	- Product
+	- product show page
+-/product
+        - product index page
+- /product/category
+        -sort by category
 - /cartItems
 	- ItemsInCart
 - /orderItems
