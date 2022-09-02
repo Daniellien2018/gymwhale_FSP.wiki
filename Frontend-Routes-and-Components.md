@@ -13,7 +13,6 @@
         - product index page
 - /product/category
         -sort by category
-- /cartItems
-	- ItemsInCart
-- /orderItems
-	- ItemsInOrder
+- /cart
+	- cartItems index
+
