@@ -6,9 +6,9 @@
 - GET /api/users - Returns user information 
 - POST /api/users - Sign Up
 
-## Session (Signin/Signout)
-- POST /api/session - Sign In
-- DELETE /api/session -Sign Out
+## Products
+- GET /api/products - return all products
+- GET /api/products/:id - return specific product
 
 ## Reviews
 - POST /api/review - Create review
@@ -23,6 +23,13 @@
 - PATCH /api/review//:id, update cartItem
 - PUT /api/review//:id, update cartItem
 - DELETE /api/cartItems/:id - remove a cartItem
+
+***
+
+
+## Session (Signin/Signout)
+- POST /api/session - Sign In
+- DELETE /api/session -Sign Out
 
 ## Payment Details
 - GET /api/paymentDetails - return payment details
