@@ -22,6 +22,7 @@
 |---|---|---|
 |id|bigint|not null, primary key   |
 |  name |  string  |  not null  |
+|  category|  string  |  not null  |
 | desc  |  text  |   |
 | price  | decimal  | not null   |
 |   created_at| timestamp  |  not null  |
