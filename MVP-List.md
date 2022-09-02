@@ -18,9 +18,11 @@ Gymshark (clone name pending) is a clone is popular fitness apparel and accessor
 - Signed-in Users can update and delete reviews/ratings.
 ## 5. Search (9/8/2022, 1 day)
 - All Users can search for items using a search bar. 
-## 6. Favorites/Lists(category)(preferred)? (9/8/2022, 1 day)
-- Users can add items to a favorite list? 
-- Users can search for items based off of category
+## 6. Favorites (9/8/2022, 1 day)
+- Users can add items to a favorite list
+- Users can remove items from favorite list
+- Users can click on items and follow links
+- Users can add to cart from favorites list
 ## 7. Production ReadMe (9/9/2022, 0.5 days)
 
 
