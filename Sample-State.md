@@ -2,8 +2,8 @@ This is the Sample State
 ``` javascript
 {
     entities: {
-        user: {
-            1: {
+        session: {
+            current_user: {
                 id: 1,
                 username: sharkshark,
                 email: shark@gym.com
@@ -37,42 +37,6 @@ This is the Sample State
                 session_id: 1,
                 product_id: 1,
                 quantity: 2
-            }
-        }
-        orderItems:{
-            1: {
-                id: 1,
-                order_id: 1,
-                product_id: 1,
-            }
-            2: {
-                id: 2,
-                order_id: 1,
-                product_id: 1,
-            }
-        }
-        orderDetails:{
-            1: {
-                id: 1,
-                user_id: 1,
-                payment_id: 1,
-                total: '90.00'
-            }
-        }
-        paymentDetails: {
-            1: {
-                id: 1,
-                order_id: 1,
-                amount: "90.00",
-                status: "unpaid",
-                paymentType: "visa"
-            }
-        }
-        shopping_session: {
-            1:{
-                id: 1,
-                user_id: 1,
-                total: '90.00'
             }
         }
     },
