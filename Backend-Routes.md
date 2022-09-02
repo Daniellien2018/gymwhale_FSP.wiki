@@ -23,20 +23,11 @@
 - PATCH /api/cartItem/:id, update cartItem
 - DELETE /api/cartItems/:id - remove a cartItem
 
-***
-
-
 ## Session (Signin/Signout)
 - POST /api/session - Sign In
 - DELETE /api/session -Sign Out
 
-## Payment Details
-- GET /api/paymentDetails - return payment details
-- GET /api/paymentDetails/:id/edit, edit paymentDetails
-- PATCH /api/paymentDetails/:id, update paymentDetails
-- PUT /api/paymentDetails/:id, update paymentDetails
-- DELETE /api/paymentDetails/:id - remove a paymentDetails
-
+***
 
 ### All Routes (For reference)
 - GET, /users, index action
