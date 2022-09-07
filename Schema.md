@@ -22,7 +22,7 @@
 |---|---|---|
 |id|bigint|not null, primary key   |
 |  name |  string  |  not null  |
-|  category|  string  |  not null  |
+|  category_id|  bigint  |  not null  |
 | desc  |  text  |   |
 | price  | decimal  | not null   |
 |   created_at| timestamp  |  not null  |
@@ -30,7 +30,18 @@
 ```
 * has_many reviews
 * has_many cartItems
+* belongs_to category
 ```
+
+## Categories
+| Column Name | Data Type | Details|
+|---|---|---|
+|id|bigint|not null, primary key   |
+|  name |  string  |  not null  |
+|   created_at| timestamp  |  not null  |
+|  modified_at | timestamp  | not null  |
+* has_many products
+
 
 ## Cart Items
 | Column Name | Data Type | Details|
