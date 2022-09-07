@@ -24,7 +24,7 @@
 |  name |  string  |  not null  |
 |  category_id|  bigint  |  not null  |
 | desc  |  text  |   |
-| price  | decimal  | not null   |
+| price  | float| not null   |
 |   created_at| timestamp  |  not null  |
 |  modified_at | timestamp  | not null  |
 ```
