@@ -1,5 +1,5 @@
 # MVP List
-Gymshark (clone name pending) is a clone is popular fitness apparel and accessory brand. GymShark(name pending) allows users to browse and search products on a stylish and modern website, as well as leave reviews and comments on a product. 
+GymWhale is a clone is popular fitness apparel and accessory brand. GymWhale allows users to browse and search products on a stylish and modern website, as well as leave reviews and comments on a product. 
 
 ## 1. Hosting on Heroku (9/2/2022)
 
